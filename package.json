@@ -1,0 +1,68 @@
+{
+  "name": "veratag-apostrophecms-module",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "main": "index.js",
+  "description": "Synchronize vera[tag] disclosures and serve language-aware disclosures on ApostropheCMS sites.",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "apostrophecms",
+    "module",
+    "veratag",
+    "kladero",
+    "disclosure",
+    "transparency"
+  ],
+  "homepage": "https://vera-tag.com",
+  "author": {
+    "name": "Kladero GmbH",
+    "url": "https://kladero.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kladero/veratag-apostrophecms-module.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kladero/veratag-apostrophecms-module/issues"
+  },
+  "engines": {
+    "node": ">=24.0.0 <25.0.0"
+  },
+  "peerDependencies": {
+    "apostrophe": "4.34.0"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "assets",
+    "views",
+    "ui/apos",
+    "LICENSE",
+    "TRADEMARKS.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "scripts": {
+    "build:ui": "tsc -b src/ui/admin && vite build --config src/ui/admin/vite.config.ts",
+    "build:server": "tsc -p tsconfig.server.json",
+    "lint:ui": "eslint src/ui/admin",
+    "zip:release": "node scripts/build-zip-release.mjs"
+  },
+  "devDependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "eslint": "^10.8.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.3",
+    "globals": "^17.7.0",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.65.0",
+    "vite": "^8.2.0",
+    "prettier": "3.6.2"
+  }
+}
