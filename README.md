@@ -94,7 +94,7 @@
 
 ### 1. Install the module
 
-The release ZIP `veratag-apostrophecms-module-1.0.0.zip` from the [GitHub releases page](https://github.com/kladero/veratag-apostrophecms-module/releases) contains the module in a `veratag-apostrophecms-module/` folder, with its compiled files.
+The release ZIP `veratag-apostrophecms-module-1.0.0.zip` from the [GitHub releases page](https://github.com/kladero-official/veratag-apostrophecms-module/releases) contains the module in a `veratag-apostrophecms-module/` folder, with its compiled files.
 
 1. Extract the ZIP to a folder that stays available to your builds, for example `packages/` next to your application.
 2. Install the module from your application directory:
@@ -404,7 +404,7 @@ The admin UI checks compatibility with the vera[tag] backend. When the backend r
 
 ## Contributing and reporting issues
 
-Source transparency is an important part of vera[tag]. You can inspect the implementation, reproduce the release build, and use this repository to discuss code-level issues or potential improvements. Please [open an issue](https://github.com/kladero/veratag-apostrophecms-module/issues) for bug reports. See [`docs/CHANGELOG.md`](docs/CHANGELOG.md) for release notes.
+Source transparency is an important part of vera[tag]. You can inspect the implementation, reproduce the release build, and use this repository to discuss code-level issues or potential improvements. Please [open an issue](https://github.com/kladero-official/veratag-apostrophecms-module/issues) for bug reports. See [`docs/CHANGELOG.md`](docs/CHANGELOG.md) for release notes.
 
 For a useful report, include your ApostropheCMS and Node.js versions, the vera[tag] module version, the affected admin page or feature, and steps to reproduce the problem. **Redact all credentials and personal data.**
 

@@ -4,7 +4,7 @@
   "private": false,
   "type": "module",
   "main": "index.js",
-  "description": "Synchronize vera[tag] disclosures and serve language-aware disclosures on ApostropheCMS sites.",
+  "description": "Synchronizes AI content disclosures with the vera[tag] platform and serves language-aware disclosures on ApostropheCMS sites.",
   "license": "GPL-2.0-or-later",
   "keywords": [
     "apostrophecms",
@@ -21,10 +21,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kladero/veratag-apostrophecms-module.git"
+    "url": "git+https://github.com/kladero-official/veratag-apostrophecms-module.git"
   },
   "bugs": {
-    "url": "https://github.com/kladero/veratag-apostrophecms-module/issues"
+    "url": "https://github.com/kladero-official/veratag-apostrophecms-module/issues"
   },
   "engines": {
     "node": ">=24.0.0 <25.0.0"
